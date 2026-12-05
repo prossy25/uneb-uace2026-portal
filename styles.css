@@ -1,0 +1,213 @@
+/* =========================================================
+   styles.css - one external stylesheet for every page of the
+   UNEB UACE 2026 Candidate Support Portal
+   ========================================================= */
+
+/* ---------- Global styles (same on all pages) ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;  /* consistent font */
+  background-color: #f4f6f2;                              /* consistent background */
+  color: #222222;
+  line-height: 1.6;
+}
+
+h1 { color: #ffffff; }   /* main heading sits on the dark header */
+h2 { color: #0b5d3b; }   /* UNEB-style green */
+h3 { color: #8a6d00; }   /* gold */
+
+main {
+  width: 92%;
+  max-width: 950px;
+  margin: 20px auto;
+}
+
+section,
+article {
+  background-color: #ffffff;
+  padding: 20px 25px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border-top: 5px solid #0b5d3b;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+article {
+  border-top-color: #b3261e;   /* red for the official warning */
+}
+
+/* ---------- Header and navigation ---------- */
+header {
+  background-color: #0b5d3b;
+  padding: 15px 10px 0;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 12px;
+  font-size: 1.6em;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;               /* horizontal layout */
+  flex-wrap: wrap;
+  justify-content: center;
+  background-color: #084a2f;
+}
+
+nav a {
+  display: block;
+  padding: 12px 18px;
+  color: #ffffff;
+  text-decoration: none;       /* no underlines */
+  font-weight: bold;
+}
+
+nav a:hover {
+  background-color: #f2c200;   /* hover colour change */
+  color: #084a2f;
+}
+
+nav a.active {
+  border-bottom: 4px solid #f2c200;   /* shows the current page */
+}
+
+/* ---------- Square bullet points ---------- */
+.square-list {
+  list-style-type: square;
+}
+
+/* ---------- Timetable ---------- */
+.table-wrap {
+  overflow-x: auto;            /* table scrolls on narrow phones */
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+caption {
+  font-weight: bold;
+  font-size: 1.1em;
+  padding: 10px;
+  color: #0b5d3b;
+}
+
+table, th, td {
+  border: 1px solid #555555;   /* visible borders */
+}
+
+th, td {
+  padding: 10px 12px;          /* padding */
+  text-align: left;
+}
+
+thead th {
+  background-color: #0b5d3b;   /* distinct header background */
+  color: #ffffff;              /* white text */
+  font-weight: bold;           /* bold */
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #ffffff;   /* alternating row colours */
+}
+
+tbody tr:nth-child(even) {
+  background-color: #e3f1e8;
+}
+
+td[colspan],
+td[rowspan] {
+  font-weight: bold;
+  background-color: #fff6cc;
+}
+
+/* ---------- Help Desk form ---------- */
+form label {
+  display: block;
+  margin-top: 14px;
+  font-weight: bold;
+}
+
+form label.inline {
+  display: inline;
+  font-weight: normal;
+  margin: 0 15px 0 4px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form select,
+form textarea {
+  width: 100%;
+  padding: 9px;
+  margin-top: 5px;
+  border: 1px solid #999999;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 1em;
+}
+
+form input:invalid:not(:placeholder-shown) {
+  border-color: #b3261e;
+}
+
+fieldset {
+  margin-top: 16px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+}
+
+legend {
+  font-weight: bold;
+}
+
+.required {
+  color: #b3261e;
+}
+
+.buttons {
+  margin-top: 20px;
+}
+
+button {
+  padding: 11px 22px;
+  margin: 0 10px 10px 0;
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #0b5d3b;
+  color: #ffffff;
+}
+
+button[type="button"] {
+  background-color: #f2c200;
+  color: #084a2f;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: #0b5d3b;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px 10px;
+}
+
+footer p {
+  margin: 5px 0;
+}

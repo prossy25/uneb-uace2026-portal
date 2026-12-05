@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help Desk | UNEB UACE 2026 Candidate Support Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="timetable.html">Timetable</a></li>
+        <li><a href="helpdesk.html" class="active">Help Desk</a></li>
+        <li><a href="malpractice.html">Report Malpractice</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Help Desk Enquiry Form</h2>
+      <p>Fill in the form below. Fields marked <span class="required">*</span> are compulsory.</p>
+
+      <form action="#" method="post">
+
+        <label for="fullname">Full Name <span class="required">*</span></label>
+        <input type="text" id="fullname" name="fullname" placeholder="e.g. Nakato Sarah" required>
+
+        <label for="email">Email Address <span class="required">*</span></label>
+        <input type="email" id="email" name="email" placeholder="e.g. name@gmail.com" required>
+
+        <label for="phone">Telephone Number <span class="required">*</span></label>
+        <input type="tel" id="phone" name="phone" placeholder="e.g. 0772123456" required>
+
+        <!--
+          UACE index number pattern: [Uu][0-9]{4}/[0-9]{3}
+          - [Uu]     : starts with the letter U (upper or lower case)
+          - [0-9]{4} : followed by exactly 4 digits, the centre number
+          - /        : then a forward slash
+          - [0-9]{3} : then exactly 3 digits, the candidate's number at that centre
+          Example of a valid index number: U0123/045
+        -->
+        <label for="indexno">UACE Index Number</label>
+        <input type="text" id="indexno" name="indexno"
+               pattern="[Uu][0-9]{4}/[0-9]{3}"
+               title="Use the format U0123/045: the letter U, 4 digits, a slash, then 3 digits"
+               placeholder="e.g. U0123/045">
+
+        <label for="district">District <span class="required">*</span></label>
+        <select id="district" name="district" required>
+          <option value="">-- Select your district --</option>
+          <option value="kampala">Kampala</option>
+          <option value="wakiso">Wakiso</option>
+          <option value="mukono">Mukono</option>
+          <option value="jinja">Jinja</option>
+          <option value="mbarara">Mbarara</option>
+          <option value="gulu">Gulu</option>
+          <option value="mbale">Mbale</option>
+        </select>
+
+        <fieldset>
+          <legend>I am a <span class="required">*</span></legend>
+          <input type="radio" id="candidate" name="persontype" value="candidate" required>
+          <label for="candidate" class="inline">Candidate</label>
+          <input type="radio" id="parent" name="persontype" value="parent">
+          <label for="parent" class="inline">Parent</label>
+          <input type="radio" id="school" name="persontype" value="school">
+          <label for="school" class="inline">School</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Topic of Enquiry</legend>
+          <input type="checkbox" id="topic-timetable" name="topic" value="timetable">
+          <label for="topic-timetable" class="inline">Timetable</label>
+          <input type="checkbox" id="topic-items" name="topic" value="allowed-items">
+          <label for="topic-items" class="inline">Allowed items</label>
+          <input type="checkbox" id="topic-registration" name="topic" value="registration">
+          <label for="topic-registration" class="inline">Registration</label>
+          <input type="checkbox" id="topic-malpractice" name="topic" value="malpractice">
+          <label for="topic-malpractice" class="inline">Malpractice</label>
+          <input type="checkbox" id="topic-results" name="topic" value="results">
+          <label for="topic-results" class="inline">Results</label>
+        </fieldset>
+
+        <label for="message">Your Message <span class="required">*</span></label>
+        <textarea id="message" name="message" rows="6" placeholder="Type your enquiry here" required></textarea>
+
+        <div class="buttons">
+          <button type="submit">Submit Enquiry</button>
+          <!-- Opens the official UNEB website in a new browser tab -->
+          <button type="button" onclick="window.open('https://uneb.ac.ug', '_blank')">UNEB SITE</button>
+        </div>
+
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Contact:</strong> Telephone +256 000 000 000 | Email support@uneb-portal.example</p>
+    <p><strong>Address:</strong> Uganda National Examinations Board, Plot 35, Martyrs Way, Ntinda, Kampala, Uganda</p>
+    <p>&copy; 2026 UNEB UACE Candidate Support Portal (student prototype). All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
